@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">LoginApp</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_to_your_account">Login to your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="validation_successful">Validation successful</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_invalid_password">Password must be 8-12 characters</string>
+    <string name="welcome_gk">Hello, Welcome to GK Industries.</string>
 </resources>
