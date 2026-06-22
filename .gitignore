@@ -1,0 +1,25 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/runConfigurations/
+
+# Gradle
+.gradle/
+
+# Local machine settings
+local.properties
+
+# Build outputs
+build/
+**/build/
+
+# Android Studio generated
+captures/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
